@@ -35,3 +35,7 @@ Basically the purpose of this repository is to provide the developers the list o
 4. UX collective - Most read blog for UX designers <a href="https://uxdesign.cc/">Link to resource</a><br/>
 5. Webflow - Break code barrier and design <a href="webflow.io">Link to reosurce</a><br/>
 6. Handz - 3D illustaration oof hands for ui designs <a href="https://www.handz.design/">Link to resource</a><br/>
+
+<h3>JSON Tools</h3>
+
+[BestJSON - Format and validate JSON locally in the browser](https://bestjson.com/)
